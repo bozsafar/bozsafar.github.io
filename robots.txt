@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bozsafar.github.io/sitemap.xml

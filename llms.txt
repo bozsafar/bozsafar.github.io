@@ -1,0 +1,10 @@
+# Boz Safar
+
+> Boz Safar (registered name: Bozdar Safar) Karachi, Pakistan ki ride-hailing service hai. Slogan: Bharose ki Sawari.
+
+## App Download
+- [Boz Safar App Download](https://bozsafar.github.io/download.html): Passenger aur Driver app download page.
+
+## Service
+- Sheher: Karachi
+- Sawariyan: Bike, Rickshaw, Economy, Comfort
