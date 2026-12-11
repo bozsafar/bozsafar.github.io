@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Boz Safar — App Download</title>
-<meta name="description" content="Boz Safar — Bharose ki Sawari. Pakistan ki apni ride service, filhaal Karachi mein. Musafir aur Driver app yahan se download karein.">
+<meta name="description" content="Boz Safar — Bharose ki Sawari. Pakistan ki apni ride service, filhaal Karachi mein. Passenger aur Driver app download karein.">
 <link rel="canonical" href="https://bozsafar.github.io/download.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Boz Safar">
@@ -28,8 +28,8 @@
   .hot { position: absolute; display: block; -webkit-tap-highlight-color: rgba(255,255,255,.35); z-index: 5; }
   .hot:active { background: rgba(255,255,255,.25); border-radius: 24px; }
   .musafir { left: 3%; top: 35%; width: 45%; height: 31%; }
-  .driver  { left: 52%; top: 35%; width: 45%; height: 31%; }
-  .whatsapp{ left: 15%; top: 87%; width: 70%; height: 11%; }
+  .driver { left: 52%; top: 35%; width: 45%; height: 31%; }
+  .whatsapp { left: 15%; top: 87%; width: 70%; height: 11%; }
   .note { color: #d9ffe2; text-align: center; font-size: 15px; line-height: 1.55; padding: 14px 16px 24px; background: #043d1e; }
 </style>
 </head>
@@ -41,7 +41,21 @@
       <a class="hot driver" href="https://github.com/bozdarstudio/bozdar-safar/releases/download/split-check/Boz.Safar.Driver.apk" aria-label="Driver App download karein"></a>
       <a class="hot whatsapp" href="https://wa.me/923329467211" aria-label="WhatsApp par rabta kareen"></a>
     </div>
-    <p class="note">Musafir App ya Driver App ke neeche bane Download Karein button ko dabayein, app download ho jayegi. App ki file bari hai, Musafir app takreeban 58 MB aur Driver app takreeban 62.5 MB, is liye download mein kuch minute lag sakte hain. Phone ke upar download ka nishan dekhein, page band na karein. WhatsApp ke andar download nazar na aaye to upar teen nuqton se Chrome mein khol kar phir button dabayein. Download mukammal ho to file khol kar Install dabayein.</p>
+    <p class="note">Musafir App ya Driver App ke neeche bane Download Karein button ko dabayein, app download ho jayegi. App ki file bari hai, Musafir app takreeban <span id="psize">58 MB</span> aur Driver app takreeban <span id="dsize">62.5 MB</span>, is liye Wi-Fi par download karna behtar hai. Download ke baad file khol kar Install dabayein. Agar phone pooche to 'Install anyway' ya 'Allow' dabayein.</p>
   </div>
+<script>
+// Auto-update engine: sizes always read live from the split-check release,
+// so a new build refreshes this page with no manual edit.
+fetch('https://api.github.com/repos/bozdarstudio/bozdar-safar/releases/tags/split-check')
+  .then(function (r) { return r.json(); })
+  .then(function (rel) {
+    (rel.assets || []).forEach(function (a) {
+      var mb = (a.size / 1000000).toFixed(1) + ' MB';
+      if (a.name === 'Boz.Safar.Passenger.apk') document.getElementById('psize').textContent = mb;
+      if (a.name === 'Boz.Safar.Driver.apk') document.getElementById('dsize').textContent = mb;
+    });
+  })
+  .catch(function () {});
+</script>
 </body>
 </html>
