@@ -21,22 +21,38 @@
 <meta name="twitter:image" content="https://bozsafar.github.io/og-preview.png">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: #043d1e; min-height: 100vh; display: flex; justify-content: center; }
-  .page { position: relative; width: 100%; max-width: 560px; }
+  body { background: #043d1e; min-height: 100vh; display: flex; justify-content: center; font-family: Arial, sans-serif; }
+  .wrap { width: 100%; max-width: 560px; }
+  .page { position: relative; width: 100%; }
   .page img { display: block; width: 100%; height: auto; }
-  .hot { position: absolute; display: block; -webkit-tap-highlight-color: transparent; }
-  .hot:active { background: rgba(255,255,255,.18); border-radius: 999px; }
-  .musafir { left: 5%; top: 58.2%; width: 42%; height: 6.6%; }
-  .driver  { left: 53%; top: 58.2%; width: 42%; height: 6.6%; }
-  .whatsapp{ left: 19%; top: 89.2%; width: 62%; height: 8.4%; }
+  .hot { position: absolute; display: block; -webkit-tap-highlight-color: rgba(255,255,255,.35); z-index: 5; }
+  .hot:active { background: rgba(255,255,255,.25); border-radius: 24px; }
+  .musafir { left: 3%; top: 35%; width: 45%; height: 31%; }
+  .driver  { left: 52%; top: 35%; width: 45%; height: 31%; }
+  .whatsapp{ left: 15%; top: 87%; width: 70%; height: 11%; }
+  .buttons { padding: 18px 14px 28px; background: #043d1e; }
+  .buttons p { color: #fff; text-align: center; font-size: 19px; font-weight: bold; margin-bottom: 14px; line-height: 1.45; }
+  .btn { display: block; text-align: center; text-decoration: none; color: #043d1e; background: linear-gradient(#ffe45c,#ffb800); border: 3px solid #fff; border-radius: 999px; padding: 18px 10px; font-size: 22px; font-weight: bold; margin-bottom: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.45); }
+  .btn:active { transform: scale(.98); }
+  .btn.green { background: linear-gradient(#35e065,#0a9b3a); color: #fff; }
+  .note { color: #d9ffe2; text-align: center; font-size: 15px; line-height: 1.5; }
 </style>
 </head>
 <body>
-  <div class="page">
-    <img src="download-page.jpg" alt="Boz Safar — Bharose ki Sawari. Musafir App aur Driver App download karein. Kiraya: Bike Rs25/km, Rickshaw Rs55/km, Economy Rs60/km, Economy A/C Rs72/km, Comfort Rs75/km.">
-    <a class="hot musafir" href="https://github.com/bozdarstudio/bozdar-safar/releases/download/split-check/Boz.Safar.Passenger.apk" aria-label="Musafir App download karein"></a>
-    <a class="hot driver" href="https://github.com/bozdarstudio/bozdar-safar/releases/download/split-check/Boz.Safar.Driver.apk" aria-label="Driver App download karein"></a>
-    <a class="hot whatsapp" href="https://wa.me/923329467211" aria-label="WhatsApp par rabta kareen"></a>
+  <div class="wrap">
+    <div class="page">
+      <img src="download-page.jpg" alt="Boz Safar — Bharose ki Sawari. Musafir App aur Driver App download karein. Kiraya: Bike Rs25/km, Rickshaw Rs55/km, Economy Rs60/km, Economy A/C Rs72/km, Comfort Rs75/km.">
+      <a class="hot musafir" href="https://github.com/bozdarstudio/bozdar-safar/releases/download/split-check/Boz.Safar.Passenger.apk" aria-label="Musafir App download karein"></a>
+      <a class="hot driver" href="https://github.com/bozdarstudio/bozdar-safar/releases/download/split-check/Boz.Safar.Driver.apk" aria-label="Driver App download karein"></a>
+      <a class="hot whatsapp" href="https://wa.me/923329467211" aria-label="WhatsApp par rabta kareen"></a>
+    </div>
+    <div class="buttons">
+      <p>App download karne ke liye neeche wala button dabayein</p>
+      <a class="btn" href="https://github.com/bozdarstudio/bozdar-safar/releases/download/split-check/Boz.Safar.Passenger.apk">⬇ Musafir App Download Karein</a>
+      <a class="btn" href="https://github.com/bozdarstudio/bozdar-safar/releases/download/split-check/Boz.Safar.Driver.apk">⬇ Driver App Download Karein</a>
+      <a class="btn green" href="https://wa.me/923329467211">WhatsApp Par Rabta Kareen</a>
+      <p class="note">Button dabane ke baad download shuru ho jayega. Download mukammal ho to file khol kar Install dabayein. Koi mushkil ho to WhatsApp par bata dein, hum ID bana kar dein ge.</p>
+    </div>
   </div>
 </body>
 </html>
